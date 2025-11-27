@@ -1,0 +1,6 @@
+selenium>=4.15.0
+together>=0.2.11
+PyMuPDF>=1.23.0
+aiofiles>=23.2.1
+playwright>=1.40.0
+httpx>=0.25.0 

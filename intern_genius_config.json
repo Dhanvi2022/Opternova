@@ -1,0 +1,50 @@
+
+{
+  "api_key": "67a1bb861e97a750ba3187849f685f067f9c9eff876e9c34aca3e10c13f683c2",
+  "resume_path": "Resume.txt",
+  "manual_review": true,
+  "log_applied": true,
+  "windows_username": "",
+  "chrome_profile": "Default",
+  "linkedin_email": "",
+  "linkedin_password": "",
+  "keywords": ["Web Developer", "Software Engineer", "PHP Developer"],
+  "cities": ["mumbai", "udaipur", "bangalore"],
+  "wfh": false, 
+  "application_limit": 20,
+
+
+  "ai_model_name": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+  "use_ai_scoring": true,
+  "min_match_score": 6.0,
+  
+  "browser_timeout": 10,
+  "application_delay": 0.5,
+  "search_pages": 2,
+  "batch_size": 5,
+  
+  "min_stipend": null,
+  "preferred_skills": ["python", "javascript", "react", "node.js"],
+  "excluded_companies": [],
+  
+  "skip_marketing_cards": true,
+  "skip_first_card": true,
+  "marketing_keywords": [
+    "marketing", "promotion", "advertisement", "sponsored", 
+    "ad", "promoted", "campaign", "brand"
+  ],
+  
+  "internship_type": "both",
+  "max_duration_months": null,
+  "graduation_year": 2024,
+  "cgpa": 8.5,
+  
+  "enable_detailed_logging": true,
+  "log_file_path": "intern_genius_detailed.log",
+  "save_screenshots": false,
+  "screenshot_dir": "screenshots",
+  
+  "headless": false,
+  "enable_caching": true,
+  "fast_mode": true
+}

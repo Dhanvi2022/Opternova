@@ -1,0 +1,11 @@
+{
+  "api_key": "67a1bb861e97a750ba3187849f685f067f9c9eff876e9c34aca3e10c13f683c2",
+  "model_name": "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
+  "platforms": [
+    "internshala"
+  ],
+  "max_applications": 20,
+  "min_relevance_score": 7.0,
+  "headless_browser": true,
+  "application_delay": 2.0
+}
